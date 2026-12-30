@@ -1,6 +1,6 @@
 export const saleConfig = {
   domain: "calltoagent.com",
-  price: 15_000,
+  price: 4_900,
   currency: "EUR",
   contactEmail: "support@calltoagent.com",
   escrowUrl: process.env.ESCROW_PURCHASE_URL ?? "",

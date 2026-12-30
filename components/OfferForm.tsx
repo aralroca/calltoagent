@@ -47,7 +47,7 @@ export default function OfferForm() {
         <label>Name<input name="name" type="text" autoComplete="name" minLength={2} maxLength={80} required placeholder="Your name" /></label>
         <label>Work email<input name="email" type="email" autoComplete="email" maxLength={160} required placeholder="you@company.com" /></label>
       </div>
-      <label>Offer (€)<div className="money-input"><span>€</span><input name="offer" type="number" inputMode="numeric" min="1" max="10000000" step="1" required placeholder="15,000" /></div></label>
+      <label>Offer (€)<div className="money-input"><span>€</span><input name="offer" type="number" inputMode="numeric" min="1" max="10000000" step="1" required placeholder="4,900" /></div></label>
       <label>Message <span className="optional">Optional</span><textarea name="message" rows={4} maxLength={1200} placeholder="Tell us briefly about your intended use." /></label>
       <label className="website-field" aria-hidden="true">Website<input name="website" type="text" tabIndex={-1} autoComplete="off" /></label>
       <button className="button button-submit" type="submit" disabled={status === "submitting"}>{status === "submitting" ? "Submitting…" : "Submit offer"} <span aria-hidden="true">→</span></button>

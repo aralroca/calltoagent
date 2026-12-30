@@ -11,7 +11,7 @@ bun run dev
 
 ## Configuration
 
-Sale details live in `lib/sale-config.ts`. The current asking price is €15,000.
+Sale details live in `lib/sale-config.ts`. The current asking price is €4,900.
 
 Set these environment variables locally and in Vercel:
 
