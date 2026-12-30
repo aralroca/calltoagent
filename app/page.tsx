@@ -25,6 +25,8 @@ export default function Home() {
           <div className="price-block">
             <span>Asking price</span>
             <strong>{formattedPrice}</strong>
+            <span>Previously listed at €15,000</span>
+            <span>30-day reduced asking price · valid through 29 January 2027</span>
           </div>
           <div className="hero-actions">
             <BuyButton escrowUrl={saleConfig.escrowUrl} />
